@@ -34,6 +34,7 @@ Conditional Logic: Using if/else to build a custom character pool.
 User Input: Handling and sanitizing data provided by the user.
 
 🌟 Future Improvements
+
 Add a Graphical User Interface (GUI) using Tkinter.
 
 Implement a Password Strength Meter to rate the generated password.
